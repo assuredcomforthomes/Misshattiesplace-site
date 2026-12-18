@@ -537,7 +537,9 @@
   .dfly-footer .logo span { color: var(--ocean); font-style: normal; font-weight: 500; }
   .dfly-footer .tagline { color: var(--text-muted); font-family: 'Playfair Display', serif; font-size: 20px; font-style: italic; margin: 0 0 28px; font-weight: 300; letter-spacing: -0.01em; }
   .dfly-footer p { color: var(--text-soft); font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; margin: 8px 0; font-weight: 500; }
-  .dfly-footer .bstrw-author, .dfly-footer .bstrw-verified { text-transform: none; letter-spacing: .3px; }
+  .dfly-footer .bstrw-author, .dfly-footer .bstrw-verified, .dfly-footer .dfly-owner-line { text-transform: none; letter-spacing: .3px; }
+  .dfly-footer .dfly-owner-line a { color: inherit; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+  .dfly-footer .dfly-owner-line a:hover { color: var(--ocean); }
 
   /* ===== CSS-ONLY LIGHTBOX ===== */
   .dfly-lbx { position: fixed; inset: 0; background: rgba(30,28,24,0.97); z-index: 99999; display: none; align-items: center; justify-content: center; }
@@ -1073,6 +1075,7 @@
       <p class="bstrw-author">Beaufort, South Carolina · Hosted by Lee, Superhost</p>
       <p class="bstrw-verified">Last verified <time datetime="2026-11-05">November 5, 2026</time></p>
       <p style="margin-top: 18px;">© Hattie's Place · All rights reserved</p>
+      <p class="dfly-owner-line">Own a Lowcountry vacation rental? Learn about full-service management with <a href="https://assuredcomforthomes.com/contact?ref=hatties-place">Assured Comfort Homes</a>.</p>
     </div>
   </footer>
 
